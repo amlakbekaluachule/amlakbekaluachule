@@ -39,13 +39,6 @@ Every project above ships a live demo, a test suite, and continuous integration.
 - **Machine Learning Intern, Space Science and Geospatial Institute, Addis Ababa** (2025) — Python image library processing 10,000 satellite images per day; CNN solar-storm detection at 92% accuracy.
 - **Student IT Technician, Columbia University Information Technology** (2024-present) — hardware, software, and audiovisual support across 100+ classrooms.
 
-## Recognition
-
-- C.P. Davis Scholar, Columbia University; Summer@SEAS Research Fellow.
-- First place, Ethiopia, NASA Space Apps Challenge 2023.
-- Bronze medals, International Youth Math Challenge and International Astronomy and Astrophysics Competition.
-- Coach, Team Ethiopia, International Olympiad on Astronomy and Astrophysics.
-
 ## Technical profile
 
 **Languages:** Python, TypeScript, JavaScript, C, Java, SQL, Julia
