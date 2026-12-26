@@ -67,7 +67,7 @@ I build at the intersection of **software engineering, machine learning, and mat
         <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
         <img src="https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
       </p>
-      <p><a href="https://github.com/amlakbekaluachule/SafePay">View repo →</a> &nbsp;·&nbsp; <a href="https://github.com/amlakbekaluachule/SafePay/stargazers">⭐ Star it</a></p>
+      <p><a href="https://amlakbekaluachule.github.io/SafePay/">🚀 Live demo</a> &nbsp;·&nbsp; <a href="https://github.com/amlakbekaluachule/SafePay">View repo →</a> &nbsp;·&nbsp; <a href="https://github.com/amlakbekaluachule/SafePay/stargazers">⭐ Star it</a></p>
     </td>
     <td width="50%" valign="top">
       <h3>🧠 <a href="https://github.com/amlakbekaluachule/intellicode__hub">Intellicode Hub</a></h3>
@@ -78,7 +78,7 @@ I build at the intersection of **software engineering, machine learning, and mat
         <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white" alt="Node.js" />
         <img src="https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
       </p>
-      <p><a href="https://github.com/amlakbekaluachule/intellicode__hub">View repo →</a> &nbsp;·&nbsp; <a href="https://github.com/amlakbekaluachule/intellicode__hub/stargazers">⭐ Star it</a></p>
+      <p><a href="https://amlakbekaluachule.github.io/intellicode__hub/">🚀 Live demo</a> &nbsp;·&nbsp; <a href="https://github.com/amlakbekaluachule/intellicode__hub">View repo →</a> &nbsp;·&nbsp; <a href="https://github.com/amlakbekaluachule/intellicode__hub/stargazers">⭐ Star it</a></p>
     </td>
   </tr>
   <tr>
@@ -91,7 +91,7 @@ I build at the intersection of **software engineering, machine learning, and mat
         <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
         <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
       </p>
-      <p><a href="https://github.com/amlakbekaluachule/scholarbot">View repo →</a> &nbsp;·&nbsp; <a href="https://github.com/amlakbekaluachule/scholarbot/stargazers">⭐ Star it</a></p>
+      <p><a href="https://amlakbekaluachule.github.io/scholarbot/">🚀 Live demo</a> &nbsp;·&nbsp; <a href="https://github.com/amlakbekaluachule/scholarbot">View repo →</a> &nbsp;·&nbsp; <a href="https://github.com/amlakbekaluachule/scholarbot/stargazers">⭐ Star it</a></p>
     </td>
     <td width="50%" valign="top">
       <h3>🗓️ <a href="https://github.com/amlakbekaluachule/MeetSync">MeetSync</a></h3>
@@ -102,7 +102,44 @@ I build at the intersection of **software engineering, machine learning, and mat
         <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white" alt="Next.js" />
         <img src="https://img.shields.io/badge/Socket.io-010101?style=flat-square&logo=socketdotio&logoColor=white" alt="Socket.io" />
       </p>
-      <p><a href="https://github.com/amlakbekaluachule/MeetSync">View repo →</a> &nbsp;·&nbsp; <a href="https://github.com/amlakbekaluachule/MeetSync/stargazers">⭐ Star it</a></p>
+      <p><a href="https://amlakbekaluachule.github.io/MeetSync/">🚀 Live demo</a> &nbsp;·&nbsp; <a href="https://github.com/amlakbekaluachule/MeetSync">View repo →</a> &nbsp;·&nbsp; <a href="https://github.com/amlakbekaluachule/MeetSync/stargazers">⭐ Star it</a></p>
+    </td>
+  </tr>
+</table>
+
+---
+
+## 🧪 From-Scratch Lab — engines, consensus & topology
+
+No frameworks doing the thinking. Each project implements the hard core itself, ships a test suite, and runs live in your browser.
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🌊 <a href="https://github.com/amlakbekaluachule/shockwave">Shockwave</a></h3>
+      <p><strong>Supply-chain stress test from SEC filings</strong></p>
+      <p>If Apple cuts orders 20%, which chip suppliers get hurt, and by how much? 1,152 filings, unmasked customers, Monte Carlo bands, systemic-risk ranking — 5 suppliers lose $3.0B in year one.</p>
+      <p><a href="https://amlakbekaluachule.github.io/shockwave/">🚀 Live demo</a> &nbsp;·&nbsp; <a href="https://github.com/amlakbekaluachule/shockwave">View repo →</a> &nbsp;·&nbsp; <a href="https://github.com/amlakbekaluachule/shockwave/stargazers">⭐ Star it</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🔥 <a href="https://github.com/amlakbekaluachule/tensorforge">TensorForge</a></h3>
+      <p><strong>Autodiff + neural networks from scratch</strong></p>
+      <p>Reverse-mode automatic differentiation and an MLP library in pure NumPy — broadcasting-aware gradients, Adam, numerical gradient checking, 100% on XOR and spiral.</p>
+      <p><a href="https://amlakbekaluachule.github.io/tensorforge/">🚀 Live demo</a> &nbsp;·&nbsp; <a href="https://github.com/amlakbekaluachule/tensorforge">View repo →</a> &nbsp;·&nbsp; <a href="https://github.com/amlakbekaluachule/tensorforge/stargazers">⭐ Star it</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>⚡ <a href="https://github.com/amlakbekaluachule/raftlab">RaftLab</a></h3>
+      <p><strong>Raft consensus + fault-injection simulator</strong></p>
+      <p>Leader election, log replication, and safety invariants under partitions, crashes, and packet loss — deterministic chaos runs that must always converge.</p>
+      <p><a href="https://amlakbekaluachule.github.io/raftlab/">🚀 Live demo</a> &nbsp;·&nbsp; <a href="https://github.com/amlakbekaluachule/raftlab">View repo →</a> &nbsp;·&nbsp; <a href="https://github.com/amlakbekaluachule/raftlab/stargazers">⭐ Star it</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🌀 <a href="https://github.com/amlakbekaluachule/homologylab">HomologyLab</a></h3>
+      <p><strong>Persistent homology engine</strong></p>
+      <p>Betti numbers, Vietoris–Rips filtrations, persistence diagrams, and exact bottleneck distances — topology computed from scratch over GF(2).</p>
+      <p><a href="https://amlakbekaluachule.github.io/homologylab/">🚀 Live demo</a> &nbsp;·&nbsp; <a href="https://github.com/amlakbekaluachule/homologylab">View repo →</a> &nbsp;·&nbsp; <a href="https://github.com/amlakbekaluachule/homologylab/stargazers">⭐ Star it</a></p>
     </td>
   </tr>
 </table>
