@@ -9,7 +9,6 @@
 <br/>
 
 <a href="https://www.linkedin.com/in/amlakbekaluachule"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="mailto:aachule@munimpact.org"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 <a href="https://github.com/amlakbekaluachule?tab=followers"><img src="https://img.shields.io/github/followers/amlakbekaluachule?style=for-the-badge&color=7c3aed&logo=github&logoColor=white&label=Followers" alt="GitHub followers" /></a>
 <img src="https://komarev.com/ghpvc/?username=amlakbekaluachule&style=for-the-badge&color=312e81&label=Profile+Views" alt="Profile views" />
 
@@ -146,7 +145,7 @@ Where the mathematics gets hands-on — geometry, topology, linear algebra, and 
 Open to collaborating on **AI products, ML systems, and ambitious full-stack builds**.
 
 <a href="https://www.linkedin.com/in/amlakbekaluachule"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
-<a href="mailto:aachule@munimpact.org"><img src="https://img.shields.io/badge/Say_Hello-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Say hello by email" /></a>
+<a href="https://github.com/amlakbekaluachule"><img src="https://img.shields.io/badge/Follow_on_GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Follow on GitHub" /></a>
 
 <br/><br/>
 
